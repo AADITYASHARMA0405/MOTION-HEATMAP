@@ -2,14 +2,14 @@
 
 A professional computer vision tool built with OpenCV to generate high-quality motion heatmaps from video feeds. Features multi-zone analytics, GDPR-compliant privacy blurring, and a minimalist web dashboard.
 
-## 📁 Project Structure
+## Project Structure
 
-- **`/app`**: Core Python logic (`motion_heatmap.py`).
-- **`/dashboard`**: Professional light-mode web dashboard for visual analytics.
-- **`/data`**: Input and output directories for video and logs.
-- **`/tests`**: Scripts for generating dummy data and verifying pipelines.
+- **app/**: Core Python logic (motion_heatmap.py).
+- **dashboard/**: Professional light-mode web dashboard for visual analytics.
+- **data/**: Input and output directories for video and logs.
+- **tests/**: Scripts for generating dummy data and verifying pipelines.
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Install Dependencies**:
    ```bash
@@ -22,10 +22,10 @@ A professional computer vision tool built with OpenCV to generate high-quality m
    ```
 
 3. **View Dashboard**:
-   - Open `dashboard/index.html` in your browser.
-   - Import the `_data.json` file from the `data/output/` directory.
+   - Open dashboard/index.html in your browser.
+   - Import the _data.json file from the data/output/ directory.
 
-## ✨ Advanced Features
+## Advanced Features
 - **Privacy Blurring**: Automatically blurs faces for GDPR compliance.
 - **Dwell-time Mapping**: Visualize where flow stagnates or lingers.
 - **Multi-Zone Logging**: Automatic motion counting for custom defined zones.
